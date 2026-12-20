@@ -6,7 +6,7 @@
   <link href="https://blog.lambert.wang/atom.xml" rel="self"/>
   
   <link href="https://blog.lambert.wang/"/>
-  <updated>2026-12-09T00:00:00.000Z</updated>
+  <updated>2026-12-20T00:00:00.000Z</updated>
   <id>https://blog.lambert.wang/</id>
   
   <author>
@@ -15,6 +15,32 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>知识还会平权吗？</title>
+    <link href="https://blog.lambert.wang/2026/12/20/2026-12-20-knowledge-equality/"/>
+    <id>https://blog.lambert.wang/2026/12/20/2026-12-20-knowledge-equality/</id>
+    <published>2026-12-20T00:00:00.000Z</published>
+    <updated>2026-12-20T00:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<p><img src="/images/20261220/ski.jpg" alt="滑雪"></p><p>最近听说，Claude 和一些像 Meta 这样的公司，把人类珍藏的书籍——特别是古本书籍——买回来，训练进系统之后，把书烧掉。不知是真是假，但感到相当震惊。</p><p>查证了一下：**”买书—切脊—扫描—销毁”是真事**，有法庭解封文件为证，The Guardian 和 404 Media 都有报道（链接见文末）。Meta 的内部项目代号 Project Vellum，计划购买并扫描最多 2000 万本书；Anthropic 的 Project Panama 从 2024 年起买了几百万本纸质书，切掉书脊扫描后送回收。但”<strong>古本、孤本</strong>“这一层目前没有实锤——被烧的主要是市面可买的旧书，Anthropic 也声称不销毁珍本；只是按 ISBN 收货的流水线并不区分畅销书和孤本，真有孤本进了切书机，外界大概永远不会知道。</p><p>未来 AI 的时代之后，人类的知识还会是平权的吗？</p><p>我觉得人的基础教育是不能丢的。如果丢失了基础教育，你获得的只是别人告诉你的信息。</p><p>但历史上这些事情发生过很多次。比如中国清代的文字狱，更早之前秦始皇的焚书坑儒。</p><p>现在确实是人类比较好的一个时代了，至少之前的十年是，知识是平权的，获取知识也比较容易。但现在是越来越难了。普通人如果不了解 AI 是怎么生成的，以后都会成为提线木偶。</p><p>当普通人很难再获取更多知识之后，这些掌握知识的人，其实是在为硅基生命探路，而非为人类服务。长期看，这些人会成为人类的罪人。</p><hr><p>参考资料：</p><ul><li><a href="https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show">Meta planned to scan and destroy books to train AI systems, documents show — The Guardian</a></li><li><a href="https://404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/">This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI — 404 Media</a></li><li><a href="https://m.163.com/dy/article/L81JMHVM0556C68I.html">切书喂AI？美AI公司买书扫描后就销毁，日本50吨二手书被碾成碎纸</a></li><li><a href="https://finance.sina.cn/2026-12-18/detail-inkepnxk3136045.d.html">AI巨头买空旧书：一道正在消失的护城河 — 钛媒体</a></li></ul>]]></content>
+    
+    
+      
+      
+    <summary type="html">&lt;p&gt;&lt;img src=&quot;/images/20261220/ski.jpg&quot; alt=&quot;滑雪&quot;&gt;&lt;/p&gt;
+&lt;p&gt;最近听说，Claude 和一些像 Meta 这样的公司，把人类珍藏的书籍——特别是古本书籍——买回来，训练进系统之后，把书烧掉。不知是真是假，但感到相当震惊。&lt;/p&gt;
+</summary>
+      
+    
+    
+    
+    <category term="Life" scheme="https://blog.lambert.wang/categories/Life/"/>
+    
+    
+    <category term="Life" scheme="https://blog.lambert.wang/tags/Life/"/>
+    
+  </entry>
   
   <entry>
     <title>还没失业的日子</title>
@@ -346,7 +372,7 @@
     <published>2024-06-09T10:00:00.000Z</published>
     <updated>2024-06-09T10:00:00.000Z</updated>
     
-    <content type="html"><![CDATA[<div class="hbe hbe-container" id="hexo-blog-encrypt"     data-hbe-format="4"     data-wpm="抱歉，这个密码看着不太对，请再试试。"     data-whm="抱歉，这个文章不能被纠正，不过您还是能看看解密后的内容。"     data-salt="e854c4bd65b4c76ce8711bfac946c4a0417291fc6207cb8c120df2baf04abb5b"     data-nonce="2c7f17542068e81d75a767d5"     data-kdf-iterations="250000"     data-auto-save="false">  <script id="hbeData" type="hbeData">    9aafd360c61ff121ffa5dfb581e256910122b11f643de7465eb6f36627f6e56eebf80ae24aa48d989b88732af0d74a8ed7ef836932865c792a22344146ae672654ec9a328f945c386fb507d60315e67348cb18b34bd234be4044a52f7811c786f0f9461ce24f98e22bb68d6b39033fc16a54728304e1a0d6b1616f5629bfe0f3ec57db039c373dbc2eeb8ab684386820782fd71a587e759a68b198bdf92934d61e48e0a641164da17482c383bf262b952409736ab3bf4458b6f491b6b0eb23c146a03914045bb7aeccacc50eb29487a745d98273d3698cd96d65701f936d5699b46f6e1a9ef849fbd187aae7e684f24e5814f21ea8c15ebd13ada86567dc36af7b384dfad05d285c3807b3ab758de56d6265f9d11464652cf422ac97d44158c6143297ab813eb087ec3d6d7864993b0fc9358d87fd0d884d22a7bbe7df556eea9412051c77d9f5d291fd69af2b2313dd3e2b1f80f558de9eb1dde9e6470dd5c7abf42990f88dbffbbc3916e77441a38879000ce2fd2992ac68270de0b82a653d6131cc963a1a12b87bcb1142f9ad155e3f88c06852b49ca72672c79094da27a1af0ee9fb9b5e99  </script>  <div class="hbe hbe-content">    <form id="hbeForm" class="hbe hbe-form">      <div class="hbe hbe-input hbe-input-default">      <input class="hbe hbe-input-field hbe-input-field-default" type="password" id="hbePass">      <label class="hbe hbe-input-label hbe-input-label-default" for="hbePass">        <span class="hbe hbe-input-label-content hbe-input-label-content-default">您好，这里需要密码。</span>      </label>    </div>      <button class="hbe hbe-button" type="submit">Decrypt</button>      <div class="hbe hbe-error" role="alert" aria-live="polite"></div>    </form>  </div></div><script data-pjax src="/lib/hbe.a3b9f59caa.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css">]]></content>
+    <content type="html"><![CDATA[<div class="hbe hbe-container" id="hexo-blog-encrypt"     data-hbe-format="4"     data-wpm="抱歉，这个密码看着不太对，请再试试。"     data-whm="抱歉，这个文章不能被纠正，不过您还是能看看解密后的内容。"     data-salt="51dd50c01622678aeba567f7a6cf26d18c8ae19ecc82a85a289498e7a3e3621d"     data-nonce="893d1d828f9b13ba0fd00c63"     data-kdf-iterations="250000"     data-auto-save="false">  <script id="hbeData" type="hbeData">    ac550ef5641f025e62865966f8e660e7c96532bcba5a2352bd8dd0edbce318182e408b1a21aa6989335baaa40948e7c1007613bb397ec13495c801098bba78a4b6ce87882509ff4a7153fe215dd60f19d63ffc722bd87d116c76cfba153aa7ced913c4efcac808389daa2404b88034fee13c7beb9283c36557db03906be37a10f181f21ee2e03ea6ff4dd0ed965310f533bb2b8cd223d87986fa82a9e6ee914d9cad53115365ea5630543407ae5f475b7619f394863ef45e1b15f50dc2738bac9cb31eee2553ce189b64babbe4dc4bc5d75ab5df1e125d78733d1c770e28fba8c2555d190403ec81dbbbf2623a8ae3b9a9052a52fa8ff9705254e840130d40b4ae8fec767f0eacd970371ecc17e5ad3c6999cfedda681905092564e122de8e293e89875595e8c31dc0fe58911586ae56236e65a3edd4e62fd0570b763e596a251468a988bdfc8ed440bd3bbd164a5b69f80b247e72676034fe2493f90b8513c2eb6f834ffd7ed082826cd8a70dca8a37f52b0775a9ec21fdba6a992ba5b584c078a3f8f79937f72ba41c0673a90cf5e57b38496b0d965566340d79c7c51672db682221f34ed2e8  </script>  <div class="hbe hbe-content">    <form id="hbeForm" class="hbe hbe-form">      <div class="hbe hbe-input hbe-input-default">      <input class="hbe hbe-input-field hbe-input-field-default" type="password" id="hbePass">      <label class="hbe hbe-input-label hbe-input-label-default" for="hbePass">        <span class="hbe hbe-input-label-content hbe-input-label-content-default">您好，这里需要密码。</span>      </label>    </div>      <button class="hbe hbe-button" type="submit">Decrypt</button>      <div class="hbe hbe-error" role="alert" aria-live="polite"></div>    </form>  </div></div><script data-pjax src="/lib/hbe.a3b9f59caa.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css">]]></content>
     
     
     <summary type="html">这里有东西被加密了，需要输入密码查看哦。</summary>
@@ -519,36 +545,6 @@
 &lt;li&gt;健康生活&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;img src=&quot;/im</summary>
-      
-    
-    
-    
-    <category term="Life" scheme="https://blog.lambert.wang/categories/Life/"/>
-    
-    
-    <category term="Life" scheme="https://blog.lambert.wang/tags/Life/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>写点啥..</title>
-    <link href="https://blog.lambert.wang/2023/01/15/20230115-Just-a-Blog/"/>
-    <id>https://blog.lambert.wang/2023/01/15/20230115-Just-a-Blog/</id>
-    <published>2023-01-15T10:00:00.000Z</published>
-    <updated>2023-01-15T10:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<p>昨天和XH聊天，说人开始怀旧了，就说明变老了。</p><p>XH的观点是，人开始怀旧了，说明自己不再进步了。</p><p>颇为认同。</p><p>还好自己还没有不停地怀旧，也保持着每年给自己制定目标的习惯。</p><p>今年给自己制定的目标：</p><ol><li>凡事贵在坚持。坚持自己所坚持的，而2022年颇有一些三天打鱼两天晒网的情况。</li><li>减少无效<em>tittytainment</em>,继续开始学习</li></ol><p>以上！</p>]]></content>
-    
-    
-      
-      
-    <summary type="html">&lt;p&gt;昨天和XH聊天，说人开始怀旧了，就说明变老了。&lt;/p&gt;
-&lt;p&gt;XH的观点是，人开始怀旧了，说明自己不再进步了。&lt;/p&gt;
-&lt;p&gt;颇为认同。&lt;/p&gt;
-&lt;p&gt;还好自己还没有不停地怀旧，也保持着每年给自己制定目标的习惯。&lt;/p&gt;
-&lt;p&gt;今年给自己制定的目标：&lt;/p&gt;
-&lt;ol&gt;
-&lt;l</summary>
       
     
     
